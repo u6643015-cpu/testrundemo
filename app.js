@@ -65,6 +65,80 @@ Object.assign(translations.th, {
   "legal.draft": "ร่างนโยบายสำหรับการสาธิตและการประเมินทางวิชาการ · ต้องผ่านการตรวจสอบทางกฎหมายก่อนเปิดให้บริการเชิงพาณิชย์"
 });
 
+Object.assign(translations.en, {
+  "reviews.nav": "Reviews",
+  "reviews.title": "Guest reviews",
+  "reviews.intro": "How was your trip? Rate Twar Mal’s service or tell us about a hotel you stayed at.",
+  "reviews.type": "Review type",
+  "reviews.service": "Twar Mal services",
+  "reviews.hotel": "Hotels",
+  "reviews.writeService": "Write a service review",
+  "reviews.writeHotel": "Write a hotel review",
+  "reviews.destination": "Destination",
+  "reviews.hotelName": "Hotel",
+  "reviews.chooseDestination": "Choose a destination",
+  "reviews.chooseHotel": "Choose a hotel",
+  "reviews.otherHotel": "Hotel not listed",
+  "reviews.customHotel": "Hotel name",
+  "reviews.rating": "Rating (required)",
+  "reviews.rating1": "1 star",
+  "reviews.rating2": "2 stars",
+  "reviews.rating3": "3 stars",
+  "reviews.rating4": "4 stars",
+  "reviews.rating5": "5 stars",
+  "reviews.name": "Display name (optional)",
+  "reviews.comment": "Your review",
+  "reviews.commentHint": "10–600 characters. Leave out contact details and booking numbers.",
+  "reviews.save": "Save review",
+  "reviews.local": "Reviews are saved in this browser only and are visible here on this device.",
+  "reviews.savedService": "Saved service reviews",
+  "reviews.savedHotel": "Saved hotel reviews",
+  "reviews.empty": "No reviews saved in this browser yet.",
+  "reviews.emptySelection": "No saved reviews match this selection.",
+  "reviews.anonymous": "Anonymous guest",
+  "reviews.saved": "Review saved in this browser.",
+  "reviews.storageError": "Could not save the review. Check your browser’s storage settings.",
+  "reviews.invalidComment": "Write at least 10 characters, excluding spaces at the beginning and end.",
+  "reviews.invalidHotel": "Enter the name of the hotel you stayed at."
+});
+
+Object.assign(translations.th, {
+  "reviews.nav": "รีวิว",
+  "reviews.title": "รีวิวจากผู้เดินทาง",
+  "reviews.intro": "ทริปของคุณเป็นอย่างไรบ้าง? ให้คะแนนบริการ Twar Mal หรือเล่าประสบการณ์การเข้าพักที่โรงแรม",
+  "reviews.type": "ประเภทรีวิว",
+  "reviews.service": "บริการ Twar Mal",
+  "reviews.hotel": "โรงแรม",
+  "reviews.writeService": "เขียนรีวิวบริการ",
+  "reviews.writeHotel": "เขียนรีวิวโรงแรม",
+  "reviews.destination": "จุดหมาย",
+  "reviews.hotelName": "โรงแรม",
+  "reviews.chooseDestination": "เลือกจุดหมาย",
+  "reviews.chooseHotel": "เลือกโรงแรม",
+  "reviews.otherHotel": "ไม่มีโรงแรมในรายการ",
+  "reviews.customHotel": "ชื่อโรงแรม",
+  "reviews.rating": "คะแนน (จำเป็น)",
+  "reviews.rating1": "1 ดาว",
+  "reviews.rating2": "2 ดาว",
+  "reviews.rating3": "3 ดาว",
+  "reviews.rating4": "4 ดาว",
+  "reviews.rating5": "5 ดาว",
+  "reviews.name": "ชื่อที่แสดง (ไม่บังคับ)",
+  "reviews.comment": "รีวิวของคุณ",
+  "reviews.commentHint": "10–600 ตัวอักษร โปรดไม่ระบุข้อมูลติดต่อหรือหมายเลขการจอง",
+  "reviews.save": "บันทึกรีวิว",
+  "reviews.local": "รีวิวจะบันทึกในเบราว์เซอร์นี้เท่านั้น และดูได้จากอุปกรณ์นี้",
+  "reviews.savedService": "รีวิวบริการที่บันทึกไว้",
+  "reviews.savedHotel": "รีวิวโรงแรมที่บันทึกไว้",
+  "reviews.empty": "ยังไม่มีรีวิวที่บันทึกในเบราว์เซอร์นี้",
+  "reviews.emptySelection": "ไม่มีรีวิวที่บันทึกไว้สำหรับตัวเลือกนี้",
+  "reviews.anonymous": "ผู้เดินทางไม่ระบุชื่อ",
+  "reviews.saved": "บันทึกรีวิวในเบราว์เซอร์นี้แล้ว",
+  "reviews.storageError": "บันทึกรีวิวไม่ได้ โปรดตรวจสอบการตั้งค่าพื้นที่จัดเก็บของเบราว์เซอร์",
+  "reviews.invalidComment": "กรุณาเขียนอย่างน้อย 10 ตัวอักษร โดยไม่นับช่องว่างที่ต้นและท้ายข้อความ",
+  "reviews.invalidHotel": "กรุณาระบุชื่อโรงแรมที่คุณเข้าพัก"
+});
+
 const destinationHighlights = {
   "Chiang Mai": [["Old City temples", "วัดในเขตเมืองเก่า"], ["Doi Suthep viewpoint", "จุดชมวิวดอยสุเทพ"], ["Nimman cafés", "คาเฟ่ย่านนิมมาน"], ["Baan Kang Wat craft village", "ชุมชนงานคราฟต์บ้านข้างวัด"], ["Mae Kampong village", "หมู่บ้านแม่กำปอง"], ["Sunday Walking Street", "ถนนคนเดินวันอาทิตย์"]],
   "Chiang Rai": [["White Temple", "วัดร่องขุ่น"], ["Blue Temple", "วัดร่องเสือเต้น"], ["Baan Dam Museum", "พิพิธภัณฑ์บ้านดำ"], ["Singha Park", "สิงห์ปาร์ค"], ["Golden Triangle", "สามเหลี่ยมทองคำ"], ["Clock Tower evening", "หอนาฬิกายามค่ำ"]],
@@ -1737,7 +1811,11 @@ qsa("[data-account-tab]").forEach((button) => button.addEventListener("click", (
 
 function setAccountName(name) {
   qsa(".account-trigger").forEach((button) => { button.textContent = `Hi, ${name.split(" ")[0]}`; });
-  localStorage.setItem("twarMalGuest", name);
+  try {
+    localStorage.setItem("twarMalGuest", name);
+  } catch {
+    // The current preview still works when the browser limits storage.
+  }
 }
 
 qs("#signin-form").addEventListener("submit", (event) => {
@@ -1755,8 +1833,200 @@ qs("#signup-form").addEventListener("submit", (event) => {
   showToast("Preview account created on this device.");
 });
 
-const savedGuest = localStorage.getItem("twarMalGuest");
+function readSavedGuest() {
+  try {
+    return localStorage.getItem("twarMalGuest");
+  } catch {
+    return null;
+  }
+}
+
+const savedGuest = readSavedGuest();
 if (savedGuest) setAccountName(savedGuest);
+
+const reviewStorageKey = "twarMalReviewsV1";
+const otherReviewHotel = "__other__";
+const guestReviewForm = qs("#guest-review-form");
+const reviewDestination = qs("#review-destination");
+const reviewHotel = qs("#review-hotel");
+const reviewCustomHotel = qs("#review-custom-hotel");
+const reviewComment = qs("#review-comment");
+const reviewCopy = (key) => translations[currentLanguage][`reviews.${key}`];
+
+function reviewKind() {
+  return qs('input[name="review-kind"]:checked').value;
+}
+
+function readGuestReviews() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(reviewStorageKey) || "[]");
+    if (!Array.isArray(saved)) return [];
+    return saved.filter((entry) => entry && ["service", "hotel"].includes(entry.kind)
+      && Number.isInteger(entry.rating) && entry.rating >= 1 && entry.rating <= 5
+      && typeof entry.comment === "string" && typeof entry.name === "string"
+      && (entry.kind === "service" || (typeof entry.hotel === "string" && destinations.includes(entry.destination)))
+      && typeof entry.createdAt === "string" && Number.isFinite(Date.parse(entry.createdAt)));
+  } catch {
+    return [];
+  }
+}
+
+function syncReviewHotels() {
+  const previousHotel = reviewHotel.value;
+  const destination = hotelCatalog[reviewDestination.value];
+  const hotels = destination ? [...new Set([...destination.budget, ...destination.mid, ...destination.premium])] : [];
+  reviewHotel.replaceChildren(new Option(reviewCopy("chooseHotel"), ""));
+  if (destination) {
+    hotels.sort((a, b) => a.localeCompare(b)).forEach((name) => reviewHotel.add(new Option(name, name)));
+    reviewHotel.add(new Option(reviewCopy("otherHotel"), otherReviewHotel));
+  }
+  if (hotels.includes(previousHotel) || (destination && previousHotel === otherReviewHotel)) reviewHotel.value = previousHotel;
+  const isHotelReview = reviewKind() === "hotel";
+  const isCustomHotel = isHotelReview && reviewHotel.value === otherReviewHotel;
+  qs("#review-hotel-fields").hidden = !isHotelReview;
+  reviewDestination.disabled = !isHotelReview;
+  reviewHotel.disabled = !isHotelReview || !destination;
+  reviewCustomHotel.disabled = !isCustomHotel;
+  qs("#review-other-hotel").hidden = !isCustomHotel;
+}
+
+function reviewTextElement(tag, value, className) {
+  const element = document.createElement(tag);
+  element.textContent = value;
+  if (className) element.className = className;
+  return element;
+}
+
+function renderGuestReviews() {
+  const kind = reviewKind();
+  const isHotel = kind === "hotel";
+  const destination = isHotel ? reviewDestination.value : "";
+  const selectedHotel = reviewHotel.value === otherReviewHotel ? reviewCustomHotel.value.trim() : reviewHotel.value;
+  const hotel = isHotel ? selectedHotel.toLowerCase() : "";
+  const reviews = readGuestReviews().filter((entry) => entry.kind === kind
+    && (!destination || entry.destination === destination)
+    && (!hotel || entry.hotel.toLowerCase() === hotel));
+
+  qs("#review-form-title").textContent = reviewCopy(isHotel ? "writeHotel" : "writeService");
+  qs("#review-feed-title").textContent = reviewCopy(isHotel ? "savedHotel" : "savedService");
+  qs("#review-empty-copy").textContent = reviewCopy(destination ? "emptySelection" : "empty");
+  qs("#review-empty").hidden = reviews.length > 0;
+  const list = qs("#guest-review-list");
+  list.hidden = reviews.length === 0;
+  list.replaceChildren();
+
+  const summary = qs("#review-summary");
+  summary.textContent = "";
+  if (!reviews.length) return;
+
+  const average = reviews.reduce((sum, entry) => sum + entry.rating, 0) / reviews.length;
+  const score = new Intl.NumberFormat(currentLanguage, { maximumFractionDigits: 1 }).format(average);
+  summary.textContent = l(`${score} out of 5 · ${reviews.length} saved ${reviews.length === 1 ? "review" : "reviews"}`, `${score} จาก 5 · บันทึก ${reviews.length} รีวิว`);
+
+  const dateFormat = new Intl.DateTimeFormat(currentLanguage === "th" ? "th-TH" : "en-GB", { dateStyle: "medium" });
+  for (const entry of reviews) {
+    const item = document.createElement("li");
+    const stars = reviewTextElement("span", "★".repeat(entry.rating) + "☆".repeat(5 - entry.rating), "review-entry-stars");
+    stars.setAttribute("aria-hidden", "true");
+    const date = dateFormat.format(new Date(entry.createdAt));
+    item.append(stars, reviewTextElement("span", reviewCopy(`rating${entry.rating}`), "sr-only"));
+    item.append(reviewTextElement("strong", isHotel ? entry.hotel : entry.name || reviewCopy("anonymous")));
+    const meta = isHotel ? [entry.destination, entry.name || reviewCopy("anonymous"), date] : [date];
+    item.append(reviewTextElement("p", meta.join(" · "), "review-entry-meta"));
+    item.append(reviewTextElement("p", entry.comment, "review-entry-comment"));
+    list.append(item);
+  }
+}
+
+function showReviewStatus(key) {
+  const status = qs("#review-status");
+  status.dataset.message = key;
+  status.textContent = key ? reviewCopy(key) : "";
+  status.toggleAttribute("data-error", key === "storageError");
+}
+
+function applyReviewLanguage() {
+  const selectedDestination = reviewDestination.value;
+  reviewDestination.replaceChildren(new Option(reviewCopy("chooseDestination"), ""));
+  [...destinations].sort((a, b) => a.localeCompare(b)).forEach((name) => reviewDestination.add(new Option(name, name)));
+  reviewDestination.value = selectedDestination;
+  syncReviewHotels();
+  renderGuestReviews();
+  showReviewStatus(qs("#review-status").dataset.message || "");
+}
+
+qs("#review-type").addEventListener("change", () => {
+  syncReviewHotels();
+  renderGuestReviews();
+  showReviewStatus("");
+});
+
+reviewDestination.addEventListener("change", () => {
+  reviewHotel.value = "";
+  reviewCustomHotel.value = "";
+  reviewCustomHotel.setCustomValidity("");
+  syncReviewHotels();
+  renderGuestReviews();
+});
+
+reviewHotel.addEventListener("change", () => {
+  reviewCustomHotel.setCustomValidity("");
+  syncReviewHotels();
+  renderGuestReviews();
+});
+
+reviewCustomHotel.addEventListener("input", () => {
+  reviewCustomHotel.setCustomValidity("");
+  renderGuestReviews();
+});
+reviewComment.addEventListener("input", () => reviewComment.setCustomValidity(""));
+guestReviewForm.addEventListener("input", () => showReviewStatus(""));
+
+guestReviewForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const comment = reviewComment.value.trim();
+  if (comment.length < 10) {
+    reviewComment.setCustomValidity(reviewCopy("invalidComment"));
+    reviewComment.reportValidity();
+    return;
+  }
+
+  const kind = reviewKind();
+  const review = {
+    kind,
+    rating: Number(qs('input[name="review-rating"]:checked', guestReviewForm).value),
+    name: qs("#review-name").value.trim(),
+    comment,
+    createdAt: new Date().toISOString()
+  };
+
+  if (kind === "hotel") {
+    review.destination = reviewDestination.value;
+    review.hotel = reviewHotel.value === otherReviewHotel ? reviewCustomHotel.value.trim() : reviewHotel.value;
+    if (!review.hotel) {
+      reviewCustomHotel.setCustomValidity(reviewCopy("invalidHotel"));
+      reviewCustomHotel.reportValidity();
+      return;
+    }
+  }
+
+  try {
+    localStorage.setItem(reviewStorageKey, JSON.stringify([review, ...readGuestReviews()]));
+  } catch {
+    showReviewStatus("storageError");
+    return;
+  }
+
+  qs("#review-name").value = "";
+  reviewComment.value = "";
+  qsa('input[name="review-rating"]', guestReviewForm).forEach((input) => { input.checked = false; });
+  renderGuestReviews();
+  showReviewStatus("saved");
+});
+
+window.addEventListener("storage", (event) => {
+  if (event.key === reviewStorageKey || event.key === null) renderGuestReviews();
+});
 
 function applyCurrentLanguage() {
   document.documentElement.lang = currentLanguage;
@@ -1765,6 +2035,7 @@ function applyCurrentLanguage() {
     const value = translations[currentLanguage][element.dataset.i18n];
     if (value) element.innerHTML = value;
   });
+  applyReviewLanguage();
   applyPlannerStaticLanguage();
   syncTravelerComposition();
   syncHotels(true);
@@ -1774,7 +2045,7 @@ function applyCurrentLanguage() {
   else renderItineraryPlans();
   calculateEstimate();
   if (!bookingReview.hidden) plannerForm.requestSubmit();
-  const guest = localStorage.getItem("twarMalGuest");
+  const guest = readSavedGuest();
   if (guest) setAccountName(guest);
 }
 
@@ -1814,6 +2085,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 qsa(".filter-tabs button").forEach((button) => button.setAttribute("aria-pressed", String(button.classList.contains("active"))));
+applyReviewLanguage();
 applyPlannerStaticLanguage();
 syncTravelerComposition();
 syncHotels();

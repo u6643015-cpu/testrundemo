@@ -190,6 +190,55 @@ img { display: block; max-width: 100%; }
 .promise p { color: var(--muted); line-height: 1.8; }
 .promise small { color: var(--pine); font-weight: 600; }
 
+.guest-reviews { padding-block: clamp(3.5rem, 8vw, 6rem); scroll-margin-top: 6rem; background: var(--sand); border-top: 1px solid var(--line); }
+.review-section-heading { margin-bottom: 1.75rem; }
+.review-section-heading h2 { margin: 0 0 .65rem; color: var(--pine-deep); font: 400 clamp(2.5rem, 5vw, 4rem)/1.08 var(--serif); }
+.review-section-heading p { max-width: 42rem; margin: 0; color: var(--muted); }
+.review-type-picker { display: flex; flex-wrap: wrap; gap: .35rem; width: fit-content; min-width: 0; margin: 0 0 1rem; padding: .3rem; border: 1px solid var(--line); background: var(--paper); }
+.review-type-picker label, .review-stars label { position: relative; cursor: pointer; }
+.review-type-picker label > span { display: grid; place-items: center; min-height: 2.75rem; padding: .45rem 1rem; color: var(--pine); font-size: .95rem; font-weight: 600; text-align: center; }
+.review-type-picker input:checked + span { color: white; background: var(--pine); }
+.guest-review-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 1rem; }
+.guest-review-panel { min-width: 0; padding: clamp(1.15rem, 3vw, 2rem); border: 1px solid var(--line); background: var(--paper); }
+.guest-review-panel h3 { margin: 0; color: var(--pine-deep); font: 400 1.65rem/1.2 var(--serif); }
+.review-form { display: grid; gap: .9rem; }
+.review-hotel-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .8rem; }
+.review-other-hotel { grid-column: 1 / -1; }
+.review-form .field > span, .review-rating legend { color: var(--pine-deep); font-size: .9rem; font-weight: 600; letter-spacing: normal; text-transform: none; }
+.review-form .field select { padding-right: 2rem; appearance: none; background: white linear-gradient(45deg, transparent 50%, var(--pine) 50%) right 1rem center / 5px 5px no-repeat; background-image: linear-gradient(45deg, transparent 50%, var(--pine) 50%), linear-gradient(135deg, var(--pine) 50%, transparent 50%); background-position: right 1rem center, right calc(1rem - 5px) center; }
+.review-form .field select:disabled { cursor: default; background-color: var(--paper); }
+.review-form small, .review-local-note { color: var(--muted); font-size: .88rem; }
+.review-rating { min-width: 0; margin: 0; padding: 0; border: 0; }
+.review-rating legend { padding: 0; }
+.review-stars { display: flex; flex-wrap: wrap; gap: .15rem; margin-top: .3rem; }
+.review-stars label > span:first-of-type { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; color: #727d78; border: 1px solid var(--line); font-size: 1.55rem; }
+.review-stars label:hover > span:first-of-type { border-color: var(--pine); }
+.review-stars input:checked + span, .review-stars label:has(~ label input:checked) > span:first-of-type { color: #795015; border-color: #d4bc8e; background: #f7ecd5; }
+.review-type-picker input:focus-visible + span, .review-stars input:focus-visible + span, .review-form .button:focus-visible { outline: 2px solid var(--pine); outline-offset: 3px; }
+.review-form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; }
+#review-status { margin: 0; color: var(--pine); font-size: .9rem; }
+#review-status[data-error] { color: #903d2d; }
+.review-local-note { margin: 0; padding-top: .75rem; border-top: 1px solid var(--line); }
+.review-summary { margin: .65rem 0 0; color: var(--muted); font-size: .95rem; }
+.review-summary:empty { display: none; }
+.review-empty { display: grid; justify-items: center; gap: .4rem; margin-top: 1rem; padding: 1.8rem 1rem; border: 1px dashed var(--line); color: var(--muted); text-align: center; }
+.review-empty span { color: #795015; font-size: 1.4rem; }
+.review-empty p { margin: 0; }
+.guest-review-list { display: grid; gap: 1rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.guest-review-list li { padding-top: 1rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.guest-review-list strong, .review-entry-stars { display: block; color: var(--pine-deep); }
+.review-entry-stars { color: #795015; letter-spacing: .1em; }
+.review-entry-meta { margin: .25rem 0 .5rem; color: var(--muted); font-size: .89rem; }
+.review-entry-comment { margin: 0; white-space: pre-wrap; }
+
+@media (max-width: 780px) {
+  .guest-review-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 420px) {
+  .review-hotel-fields { grid-template-columns: minmax(0, 1fr); }
+}
+
 .legal-center { padding: 95px 0; border-top: 1px solid var(--line); background: linear-gradient(135deg, #f5f0e6, #fffdf8); }
 .legal-heading { display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px; align-items: end; margin-bottom: 40px; }
 .legal-heading h2 { margin-top: 12px; font-size: clamp(42px, 5vw, 64px); }

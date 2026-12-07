@@ -29,6 +29,7 @@
           <a href="#journeys" data-i18n="nav.packages">Journeys</a>
           <a href="#rentals" data-i18n="nav.rentals">Self-drive</a>
           <a href="#about" data-i18n="nav.why">Why us</a>
+          <a href="#reviews" data-i18n="reviews.nav">Reviews</a>
           <div class="mobile-nav-actions">
             <button class="lang-toggle" type="button" aria-label="Switch language"><span class="active">EN</span><span>ไทย</span></button>
             <button class="text-button account-trigger" type="button" data-i18n="nav.signin">Sign in</button>
@@ -284,6 +285,54 @@
         </div>
       </section>
 
+      <section class="guest-reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="shell">
+          <header class="review-section-heading">
+            <h2 id="reviews-title" data-i18n="reviews.title">Guest reviews</h2>
+            <p data-i18n="reviews.intro">How was your trip? Rate Twar Mal’s service or tell us about a hotel you stayed at.</p>
+          </header>
+
+          <fieldset class="review-type-picker" id="review-type">
+            <legend class="sr-only" data-i18n="reviews.type">Review type</legend>
+            <label><input class="sr-only" type="radio" name="review-kind" value="service" checked /><span data-i18n="reviews.service">Twar Mal services</span></label>
+            <label><input class="sr-only" type="radio" name="review-kind" value="hotel" /><span data-i18n="reviews.hotel">Hotels</span></label>
+          </fieldset>
+
+          <div class="guest-review-grid">
+            <form class="guest-review-panel review-form" id="guest-review-form" aria-labelledby="review-form-title" aria-describedby="review-local-note">
+              <h3 id="review-form-title" data-i18n="reviews.writeService">Write a service review</h3>
+              <div class="review-hotel-fields" id="review-hotel-fields" hidden>
+                <label class="field"><span data-i18n="reviews.destination">Destination</span><select id="review-destination" required disabled></select></label>
+                <label class="field"><span data-i18n="reviews.hotelName">Hotel</span><select id="review-hotel" required disabled></select></label>
+                <label class="field review-other-hotel" id="review-other-hotel" hidden><span data-i18n="reviews.customHotel">Hotel name</span><input id="review-custom-hotel" type="text" maxlength="100" required disabled /></label>
+              </div>
+              <fieldset class="review-rating">
+                <legend data-i18n="reviews.rating">Rating (required)</legend>
+                <div class="review-stars">
+                  <label><input class="sr-only" type="radio" name="review-rating" value="1" required /><span aria-hidden="true">★</span><span class="sr-only" data-i18n="reviews.rating1">1 star</span></label>
+                  <label><input class="sr-only" type="radio" name="review-rating" value="2" /><span aria-hidden="true">★</span><span class="sr-only" data-i18n="reviews.rating2">2 stars</span></label>
+                  <label><input class="sr-only" type="radio" name="review-rating" value="3" /><span aria-hidden="true">★</span><span class="sr-only" data-i18n="reviews.rating3">3 stars</span></label>
+                  <label><input class="sr-only" type="radio" name="review-rating" value="4" /><span aria-hidden="true">★</span><span class="sr-only" data-i18n="reviews.rating4">4 stars</span></label>
+                  <label><input class="sr-only" type="radio" name="review-rating" value="5" /><span aria-hidden="true">★</span><span class="sr-only" data-i18n="reviews.rating5">5 stars</span></label>
+                </div>
+              </fieldset>
+              <label class="field"><span data-i18n="reviews.name">Display name (optional)</span><input id="review-name" type="text" maxlength="40" /></label>
+              <label class="field"><span data-i18n="reviews.comment">Your review</span><textarea id="review-comment" rows="4" minlength="10" maxlength="600" required aria-describedby="review-comment-hint"></textarea></label>
+              <small id="review-comment-hint" data-i18n="reviews.commentHint">10–600 characters. Leave out contact details and booking numbers.</small>
+              <div class="review-form-actions"><button class="button" type="submit" data-i18n="reviews.save">Save review</button><p id="review-status" role="status"></p></div>
+              <p class="review-local-note" id="review-local-note" data-i18n="reviews.local">Reviews are saved in this browser only and are visible here on this device.</p>
+            </form>
+
+            <section class="guest-review-panel review-feed" aria-labelledby="review-feed-title">
+              <h3 id="review-feed-title" data-i18n="reviews.savedService">Saved service reviews</h3>
+              <p class="review-summary" id="review-summary"></p>
+              <div class="review-empty" id="review-empty"><span aria-hidden="true">☆ ☆ ☆ ☆ ☆</span><p id="review-empty-copy" data-i18n="reviews.empty">No reviews saved in this browser yet.</p></div>
+              <ul class="guest-review-list" id="guest-review-list" hidden></ul>
+            </section>
+          </div>
+        </div>
+      </section>
+
       <section class="legal-center" id="policies" aria-labelledby="policies-title">
         <div class="shell">
           <div class="legal-heading">
@@ -319,7 +368,7 @@
           <p>Private journeys across Thailand, shaped around you.</p>
         </div>
         <div><h3>Explore</h3><a href="#destinations">Destinations</a><a href="#journeys">Journeys</a><a href="#rentals">Self-drive</a></div>
-        <div><h3>Support</h3><a href="#about">How it works</a><a href="#cancellation">Cancellation promise</a><a href="#policies">Terms &amp; privacy</a><button class="account-trigger footer-button" type="button">Account</button></div>
+        <div><h3>Support</h3><a href="#about">How it works</a><a href="#cancellation">Cancellation promise</a><a href="#reviews" data-i18n="reviews.nav">Reviews</a><a href="#policies">Terms &amp; privacy</a><button class="account-trigger footer-button" type="button">Account</button></div>
         <div class="footer-action"><h3>Ready when you are.</h3><button class="button button-outline open-planner" type="button">Plan my trip</button></div>
       </div>
       <div class="footer-bottom shell"><span>© 2026 Twar Mal Travel &amp; Tour</span><span>Thailand · Prices in THB</span><span>Website preview</span></div>
