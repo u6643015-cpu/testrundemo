@@ -4,28 +4,36 @@ const destinations = [
 
 const translations = {
   en: {
-    "nav.destinations": "Destinations", "nav.packages": "Journeys", "nav.rentals": "Self-drive", "nav.why": "Why us", "nav.signin": "Sign in", "nav.plan": "Plan my trip",
+    "nav.destinations": "Destinations", "nav.packages": "Journeys", "nav.rentals": "Transport", "nav.why": "Why us", "nav.signin": "Sign in", "nav.plan": "Plan my trip",
     "hero.eyebrow": "PRIVATE JOURNEYS · BEAUTIFULLY ARRANGED", "hero.title": "Thailand,<br><em>tailored to you.</em>", "hero.copy": "Arrive with a dream. We shape the stay, the table, the road, and every remarkable moment in between.", "hero.cta": "Create my journey", "hero.explore": "Explore signature journeys",
     "finder.where": "Where would you like to go?", "finder.duration": "Journey length", "finder.style": "Travel style",
     "intro.eyebrow": "YOUR THAILAND, YOUR RHYTHM", "intro.title": "Not a fixed tour.<br>A journey that fits.", "intro.copy": "We begin when you arrive. Choose the places, pace, hotel, restaurants, and how you move—we arrange the details around you.", "intro.link": "See how it works <span>→</span>",
     "benefit.one.title": "Made around you", "benefit.one.copy": "Adjust your days, destinations, dining, and stays before you confirm.", "benefit.two.title": "One seamless arrival", "benefit.two.copy": "From airport welcome to every local transfer, your route is handled.", "benefit.three.title": "Travel your way", "benefit.three.copy": "Choose a private driver or take the wheel with a car or motorcycle.", "benefit.four.title": "Book with confidence", "benefit.four.copy": "Free cancellation, less only any hotel fee that cannot be refunded.",
     "dest.eyebrow": "23 PLACES TO BEGIN", "dest.title": "Find your kind of Thailand.", "dest.all": "All", "dest.city": "Cities", "dest.nature": "Nature", "dest.island": "Islands", "dest.viewall": "View all destinations",
     "journeys.eyebrow": "SIGNATURE STARTING POINTS", "journeys.title": "Stay for a day.<br>Remember it for years.", "journeys.copy": "Every journey is editable. Swap a place, extend a stay, choose a different table—nothing is fixed until you confirm.",
-    "style.eyebrow": "TRAVEL THAT FEELS LIKE YOU", "style.title": "Different ages.<br>Different energies.<br><em>Your kind of wonderful.</em>", "style.slow.title": "Slow & serene", "style.slow.copy": "Temples, gardens, rivers, gentle days", "style.social.title": "Social & vibrant", "style.social.copy": "Cozy cafés, beaches, nightlife, city energy", "style.family.title": "Family explorer", "style.family.copy": "Easy logistics, shared discovery, flexible pace", "style.island.title": "Island reset", "style.island.copy": "Turquoise water, soft sand, nothing rushed",
-    "rental.eyebrow": "TAKE YOUR OWN ROAD", "rental.title": "Prefer the wheel?", "rental.copy": "Choose the vehicle type, brand, model, and year that suits you. Self-drive cars start from ฿800 per day; a private car with driver starts from ฿1,700 per day.", "rental.one": "Motorcycles priced by brand and model", "rental.two": "Hotel or airport handover options", "rental.three": "Sedan, 7-seater, van, premium, or pickup", "rental.cta": "Explore self-drive",
+    "style.title": "Find your travel style", "style.intro": "Choose a style to preview a day on your trip.",
+    "style.slow.title": "Slow & serene", "style.social.title": "Social & vibrant", "style.family.title": "Family explorer", "style.island.title": "Island reset",
+    "style.sample": "A sample day", "style.morning": "Morning", "style.afternoon": "Afternoon", "style.evening": "Evening", "style.cta": "Plan with this style",
+    "rental.title": "Compare local transport", "rental.copy": "Choose your destination and compare estimated daily rates by vehicle.", "rental.destination": "Destination",
+    "rental.mode": "Transport option", "rental.moto": "Motorcycle", "rental.car": "Self-drive car", "rental.driver": "Car with driver",
+    "rental.island": "On Koh Larn, only motorcycle rental is available.", "rental.vehicle": "Vehicle model", "rental.estimate": "Estimated rate", "rental.unit": "/ vehicle / day", "rental.cta": "Use in trip planner",
     "promise.eyebrow": "A CLEAR CANCELLATION PROMISE", "promise.title": "Plans can change.<br>Peace of mind shouldn’t.", "promise.copy": "Cancel without a Twar Mal cancellation fee and receive a full refund. If your chosen hotel has a non-refundable policy, only that hotel charge is deducted.", "promise.note": "Your exact hotel conditions are shown before card payment.",
     "final.eyebrow": "YOUR JOURNEY STARTS HERE", "final.title": "Where will Thailand<br><em>take you?</em>", "final.cta": "Start planning"
   },
   th: {
-    "nav.destinations": "จุดหมาย", "nav.packages": "แพ็กเกจ", "nav.rentals": "เช่ารถขับเอง", "nav.why": "ทำไมต้องเรา", "nav.signin": "เข้าสู่ระบบ", "nav.plan": "วางแผนทริป",
+    "nav.destinations": "จุดหมาย", "nav.packages": "แพ็กเกจ", "nav.rentals": "การเดินทาง", "nav.why": "ทำไมต้องเรา", "nav.signin": "เข้าสู่ระบบ", "nav.plan": "วางแผนทริป",
     "hero.eyebrow": "ทริปส่วนตัว · ออกแบบอย่างพิถีพิถัน", "hero.title": "เที่ยวเมืองไทย<br><em>ในแบบของคุณ</em>", "hero.copy": "แค่บอกความฝัน เราจะจัดที่พัก ร้านอาหาร การเดินทาง และทุกช่วงเวลาพิเศษให้ลงตัว", "hero.cta": "สร้างทริปของฉัน", "hero.explore": "ดูทริปแนะนำ",
     "finder.where": "อยากไปที่ไหน?", "finder.duration": "ระยะเวลา", "finder.style": "สไตล์การเที่ยว",
     "intro.eyebrow": "เมืองไทยของคุณ จังหวะของคุณ", "intro.title": "ไม่ใช่ทัวร์สำเร็จรูป<br>แต่เป็นทริปที่พอดี", "intro.copy": "เราเริ่มดูแลตั้งแต่คุณมาถึง เลือกสถานที่ จังหวะ ที่พัก ร้านอาหาร และการเดินทาง แล้วเราจัดรายละเอียดทั้งหมดให้", "intro.link": "ดูขั้นตอน <span>→</span>",
     "benefit.one.title": "ออกแบบรอบตัวคุณ", "benefit.one.copy": "ปรับวัน สถานที่ ร้านอาหาร และที่พักได้ก่อนยืนยัน", "benefit.two.title": "เดินทางราบรื่น", "benefit.two.copy": "ตั้งแต่รับที่สนามบินจนถึงทุกการเดินทางในพื้นที่", "benefit.three.title": "เที่ยวในแบบคุณ", "benefit.three.copy": "เลือกรถพร้อมคนขับ หรือขับรถยนต์และมอเตอร์ไซค์เอง", "benefit.four.title": "จองอย่างสบายใจ", "benefit.four.copy": "ยกเลิกฟรี หักเฉพาะค่าโรงแรมที่ไม่สามารถคืนได้",
     "dest.eyebrow": "23 จุดหมายให้เริ่มต้น", "dest.title": "พบเมืองไทยในแบบที่คุณชอบ", "dest.all": "ทั้งหมด", "dest.city": "เมือง", "dest.nature": "ธรรมชาติ", "dest.island": "เกาะ", "dest.viewall": "ดูจุดหมายทั้งหมด",
     "journeys.eyebrow": "ทริปแนะนำสำหรับเริ่มต้น", "journeys.title": "อยู่เพียงหนึ่งวัน<br>จดจำไปอีกหลายปี", "journeys.copy": "ทุกทริปแก้ไขได้ เปลี่ยนสถานที่ เพิ่มวัน หรือเลือกร้านใหม่ ทุกอย่างยืดหยุ่นจนกว่าคุณจะยืนยัน",
-    "style.eyebrow": "การเดินทางที่เป็นตัวคุณ", "style.title": "ต่างวัย ต่างพลัง<br><em>แต่พิเศษในแบบของคุณ</em>", "style.slow.title": "สบายและสงบ", "style.slow.copy": "วัด สวน แม่น้ำ และวันสบาย ๆ", "style.social.title": "สนุกและมีสีสัน", "style.social.copy": "คาเฟ่ ชายหาด ชีวิตกลางคืน และเมือง", "style.family.title": "ครอบครัวนักสำรวจ", "style.family.copy": "เดินทางง่าย ค้นพบร่วมกัน จังหวะยืดหยุ่น", "style.island.title": "พักใจบนเกาะ", "style.island.copy": "ทะเลสีฟ้า หาดนุ่ม และไม่ต้องเร่งรีบ",
-    "rental.eyebrow": "เลือกเส้นทางด้วยตัวเอง", "rental.title": "อยากขับเองไหม?", "rental.copy": "เลือกประเภทรถ ยี่ห้อ รุ่น และปี รถเช่าขับเองเริ่มต้น ฿800 ต่อวัน และรถพร้อมคนขับเริ่มต้น ฿1,700 ต่อวัน", "rental.one": "มอเตอร์ไซค์คิดราคาตามยี่ห้อและรุ่น", "rental.two": "รับรถที่โรงแรมหรือสนามบิน", "rental.three": "รถเก๋ง 7 ที่นั่ง รถตู้ รถพรีเมียม หรือกระบะ", "rental.cta": "ดูรถเช่าขับเอง",
+    "style.title": "ค้นหาสไตล์เที่ยวของคุณ", "style.intro": "เลือกสไตล์เพื่อดูตัวอย่างหนึ่งวันในทริปของคุณ",
+    "style.slow.title": "สบายและสงบ", "style.social.title": "สนุกและมีสีสัน", "style.family.title": "ครอบครัวนักสำรวจ", "style.island.title": "พักใจบนเกาะ",
+    "style.sample": "ตัวอย่างแผนเที่ยวหนึ่งวัน", "style.morning": "ช่วงเช้า", "style.afternoon": "ช่วงบ่าย", "style.evening": "ช่วงเย็น", "style.cta": "วางแผนด้วยสไตล์นี้",
+    "rental.title": "เปรียบเทียบการเดินทางในพื้นที่", "rental.copy": "เลือกจุดหมายแล้วเปรียบเทียบราคาประมาณการต่อวันตามรุ่นรถ", "rental.destination": "จุดหมาย",
+    "rental.mode": "ตัวเลือกการเดินทาง", "rental.moto": "มอเตอร์ไซค์", "rental.car": "รถยนต์ขับเอง", "rental.driver": "รถพร้อมคนขับ",
+    "rental.island": "เกาะล้านมีเฉพาะมอเตอร์ไซค์ให้เช่า", "rental.vehicle": "รุ่นรถ", "rental.estimate": "ราคาประมาณการ", "rental.unit": "/ คัน / วัน", "rental.cta": "ใช้ในแพลนเนอร์",
     "promise.eyebrow": "คำสัญญาเรื่องการยกเลิก", "promise.title": "แผนเปลี่ยนได้<br>ความสบายใจไม่ควรเปลี่ยน", "promise.copy": "ยกเลิกได้โดยไม่มีค่าธรรมเนียมจาก Twar Mal และรับเงินคืนเต็มจำนวน หากโรงแรมที่เลือกไม่คืนเงิน จะหักเฉพาะค่าโรงแรมนั้น", "promise.note": "เงื่อนไขโรงแรมจะแสดงชัดเจนก่อนชำระด้วยบัตร",
     "final.eyebrow": "การเดินทางเริ่มที่นี่", "final.title": "เมืองไทยจะพาคุณ<br><em>ไปที่ไหน?</em>", "final.cta": "เริ่มวางแผน"
   }
@@ -280,6 +288,33 @@ const vehicleCatalog = {
     { type: "Van", brand: "Hyundai", model: "H-1 + driver", year: 2023, rate: 3000, capacity: 10 },
     { type: "Premium", brand: "Mercedes-Benz", model: "E-Class + driver", year: 2023, rate: 4500, capacity: 4 },
     { type: "Premium", brand: "Toyota", model: "Alphard + driver", year: 2024, rate: 5500, capacity: 7 }
+  ]
+};
+
+const stylePreviews = {
+  slow: [
+    ["Temples, quiet gardens and plenty of time to rest.", "เที่ยววัด เดินเล่นในสวนเงียบ ๆ และมีเวลาพัก"],
+    ["Temple visit and morning tea", "ไหว้พระและจิบชายามเช้า"],
+    ["A garden stroll with a rest break", "เดินเล่นในสวนและแวะพัก"],
+    ["Early dinner by the river", "มื้อเย็นริมแม่น้ำแบบไม่ดึก"]
+  ],
+  social: [
+    ["Cozy cafés, night markets and time to explore.", "คาเฟ่น่านั่ง ตลาดกลางคืน และเวลาเดินเที่ยว"],
+    ["A neighborhood café", "คาเฟ่ในย่านท้องถิ่น"],
+    ["Shops and street art", "ร้านค้าและสตรีทอาร์ต"],
+    ["Night market or rooftop drinks", "ตลาดกลางคืนหรือจิบเครื่องดื่มบนดาดฟ้า"]
+  ],
+  family: [
+    ["Short outings and flexible breaks for the whole family.", "เที่ยวระยะสั้นและพักได้ตามจังหวะของครอบครัว"],
+    ["An interactive museum", "พิพิธภัณฑ์แบบมีส่วนร่วม"],
+    ["A park picnic and playtime", "ปิกนิกและเล่นในสวน"],
+    ["A family-friendly dinner", "มื้อเย็นที่เหมาะกับครอบครัว"]
+  ],
+  island: [
+    ["Slow mornings, beach time and a sunset stop.", "เช้าสบาย ๆ พักริมทะเล และแวะชมพระอาทิตย์ตก"],
+    ["A walk along the beach", "เดินเล่นริมชายหาด"],
+    ["A swim or a shaded beach break", "เล่นน้ำหรือพักในร่มริมหาด"],
+    ["A sunset viewpoint", "จุดชมพระอาทิตย์ตก"]
   ]
 };
 
@@ -805,9 +840,13 @@ function selectedHotelRate() {
   return Number(hotelSelect.selectedOptions[0]?.dataset.rate || 0);
 }
 
+function vehicleKey(vehicle) {
+  return `${vehicle.brand}-${vehicle.model}-${vehicle.year}`;
+}
+
 function selectedVehicle() {
   if (transportSelect.value === "none") return null;
-  return vehicleCatalog[transportSelect.value].find((vehicle) => vehicleModelSelect.value === `${vehicle.brand}-${vehicle.model}-${vehicle.year}`) || null;
+  return vehicleCatalog[transportSelect.value].find((vehicle) => vehicleModelSelect.value === vehicleKey(vehicle)) || null;
 }
 
 function syncRoomRequirement(showNotice = false) {
@@ -854,7 +893,7 @@ function syncVehicleModels() {
   vehicleModelSelect.innerHTML = "";
   vehicleCatalog[mode].filter((vehicle) => vehicle.type === vehicleTypeSelect.value).forEach((vehicle) => {
     const option = document.createElement("option");
-    option.value = `${vehicle.brand}-${vehicle.model}-${vehicle.year}`;
+    option.value = vehicleKey(vehicle);
     option.textContent = `${vehicle.brand} ${vehicle.model} · ${vehicle.year} · ${formatTHB(vehicle.rate)} / ${l("day", "วัน")}`;
     vehicleModelSelect.append(option);
   });
@@ -1297,7 +1336,7 @@ function applyBudgetSuggestion() {
   if (recommendation.transport.vehicle) {
     vehicleTypeSelect.value = recommendation.transport.vehicle.type;
     syncVehicleModels();
-    vehicleModelSelect.value = `${recommendation.transport.vehicle.brand}-${recommendation.transport.vehicle.model}-${recommendation.transport.vehicle.year}`;
+    vehicleModelSelect.value = vehicleKey(recommendation.transport.vehicle);
     vehicleCountAutomatic = true;
     vehicleCountInput.value = String(recommendation.transport.count);
   }
@@ -1377,16 +1416,32 @@ function calculateEstimate() {
 
 function openPlanner(options = {}) {
   if (!plannerModal.classList.contains("open")) plannerReturnFocus = document.activeElement;
+  const previousDestination = destinationSelect.value;
   if (options.destination && destinations.includes(options.destination)) destinationSelect.value = options.destination;
+  const destinationChanged = destinationSelect.value !== previousDestination;
+  if (destinationChanged && mealPlans.length) {
+    mealPlans = [];
+    showToast(l("Meal plans cleared because the destination changed.", "ล้างแผนมื้ออาหารแล้วเนื่องจากเปลี่ยนจุดหมาย"));
+  }
+  if (destinationChanged || options.duration || options.tier || options.transport) clearAppliedBestFit();
   if (options.duration) durationSelect.value = String(options.duration);
   if (options.style) qs("#planner-style").value = options.style;
   if (options.tier) chooseTier(options.tier);
-  if (options.transport === "Self-drive rental") transportSelect.value = "car";
-  syncHotels();
+  if (Object.hasOwn(vehicleCatalog, options.transport)) {
+    transportSelect.value = options.transport;
+    vehicleCountAutomatic = true;
+    if (options.vehicle) {
+      syncTransportFields();
+      vehicleTypeSelect.value = options.vehicle.type;
+      syncVehicleModels();
+      vehicleModelSelect.value = vehicleKey(options.vehicle);
+    }
+  }
+  syncHotels(!destinationChanged && !options.tier);
   syncTransportFields();
   syncMealDayOptions();
   syncTravelerComposition();
-  syncItineraryDays(!itineraryPlans.length);
+  syncItineraryDays(destinationChanged || !itineraryCustomized);
   qs(".custom-days-field").hidden = durationSelect.value !== "custom";
   plannerForm.hidden = false;
   bookingReview.hidden = true;
@@ -1427,7 +1482,7 @@ function showToast(message) {
   toastTimer = setTimeout(() => toast.classList.remove("show"), 3800);
 }
 
-qsa(".open-planner").forEach((button) => button.addEventListener("click", () => openPlanner({ transport: button.dataset.transport })));
+qsa(".open-planner").forEach((button) => button.addEventListener("click", () => openPlanner()));
 qsa("[data-close-modal]").forEach((button) => button.addEventListener("click", () => closeModal(plannerModal)));
 qsa("[data-close-account]").forEach((button) => button.addEventListener("click", () => closeModal(accountModal)));
 
@@ -1450,10 +1505,66 @@ qsa(".destination-card").forEach((card) => {
 qsa(".destination-list button").forEach((button) => button.addEventListener("click", () => openPlanner({ destination: button.textContent })));
 qsa(".package-card button").forEach((button) => button.addEventListener("click", () => openPlanner({ duration: button.closest(".package-card").dataset.duration })));
 qsa(".tier-card").forEach((button) => button.addEventListener("click", () => openPlanner({ tier: button.dataset.tier })));
-qsa(".style-options button").forEach((button) => button.addEventListener("click", () => {
-  qsa(".style-options button").forEach((item) => item.classList.remove("active"));
-  button.classList.add("active");
-  openPlanner({ style: button.dataset.style });
+const selectedStylePreview = () => qs('input[name="style-preview"]:checked');
+
+function renderStylePreview() {
+  const content = stylePreviews[selectedStylePreview().dataset.preview];
+  ["description", "morning", "afternoon", "evening"].forEach((field, index) => {
+    qs(`#style-preview-${field}`).textContent = l(...content[index]);
+  });
+}
+
+const rideDestination = qs("#ride-destination");
+const rideModel = qs("#ride-model");
+const rideModes = qsa('input[name="ride-mode"]');
+const selectedRideMode = () => rideModes.find((input) => input.checked).value;
+
+function selectedRideVehicle() {
+  return vehicleCatalog[selectedRideMode()].find((vehicle) => vehicleKey(vehicle) === rideModel.value);
+}
+
+function renderRidePrice() {
+  const vehicle = selectedRideVehicle();
+  qs("#ride-price").textContent = formatTHB(vehicle.rate);
+  qs("#ride-capacity").textContent = l(`Capacity: ${vehicle.capacity} people`, `รองรับ ${vehicle.capacity} คน`);
+}
+
+function syncRideChoices() {
+  const motorcycleOnly = rideDestination.value === "Koh Larn";
+  rideModes.forEach((input) => {
+    input.disabled = motorcycleOnly && input.value !== "moto";
+    if (motorcycleOnly && input.value === "moto") input.checked = true;
+  });
+  qs("#ride-restriction").hidden = !motorcycleOnly;
+
+  qsa("[data-ride-rate]").forEach((label) => {
+    const mode = label.dataset.rideRate;
+    const rate = Math.min(...vehicleCatalog[mode].map((vehicle) => vehicle.rate));
+    label.textContent = motorcycleOnly && mode !== "moto"
+      ? l("Unavailable on Koh Larn", "ไม่มีบริการบนเกาะล้าน")
+      : l(`From ${formatTHB(rate)} / day`, `เริ่ม ${formatTHB(rate)} / วัน`);
+  });
+
+  const previousModel = rideModel.value;
+  const vehicles = [...vehicleCatalog[selectedRideMode()]].sort((a, b) => a.rate - b.rate);
+  rideModel.replaceChildren(...vehicles.map((vehicle) =>
+    new Option(`${vehicle.brand} ${vehicle.model} · ${vehicle.year}`, vehicleKey(vehicle))
+  ));
+  if (vehicles.some((vehicle) => vehicleKey(vehicle) === previousModel)) rideModel.value = previousModel;
+  renderRidePrice();
+}
+
+rideDestination.append(...destinations.map((name) => new Option(name, name)));
+rideDestination.value = destinationSelect.value;
+rideDestination.addEventListener("change", syncRideChoices);
+qs(".ride-choices").addEventListener("change", syncRideChoices);
+rideModel.addEventListener("change", renderRidePrice);
+qs(".style-choices").addEventListener("change", renderStylePreview);
+qs("#use-travel-style").addEventListener("click", () => openPlanner({ style: selectedStylePreview().value }));
+qs("#use-transport").addEventListener("click", () => openPlanner({
+  destination: rideDestination.value,
+  transport: selectedRideMode(),
+  vehicle: selectedRideVehicle()
 }));
 
 qsa(".filter-tabs button").forEach((button) => button.addEventListener("click", () => {
@@ -2037,6 +2148,8 @@ function applyCurrentLanguage() {
   });
   applyReviewLanguage();
   applyPlannerStaticLanguage();
+  renderStylePreview();
+  syncRideChoices();
   syncTravelerComposition();
   syncHotels(true);
   syncTransportFields();
@@ -2087,6 +2200,8 @@ document.addEventListener("keydown", (event) => {
 qsa(".filter-tabs button").forEach((button) => button.setAttribute("aria-pressed", String(button.classList.contains("active"))));
 applyReviewLanguage();
 applyPlannerStaticLanguage();
+renderStylePreview();
+syncRideChoices();
 syncTravelerComposition();
 syncHotels();
 syncTransportFields();

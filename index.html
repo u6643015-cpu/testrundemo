@@ -27,7 +27,7 @@
         <div class="nav-links" id="nav-links">
           <a href="#destinations" data-i18n="nav.destinations">Destinations</a>
           <a href="#journeys" data-i18n="nav.packages">Journeys</a>
-          <a href="#rentals" data-i18n="nav.rentals">Self-drive</a>
+          <a href="#rentals" data-i18n="nav.rentals">Transport</a>
           <a href="#about" data-i18n="nav.why">Why us</a>
           <a href="#reviews" data-i18n="reviews.nav">Reviews</a>
           <div class="mobile-nav-actions">
@@ -239,39 +239,61 @@
         <p class="pricing-note">Plan prices exclude hotels, optional transportation, and every restaurant bill. Hotel estimates are added after you choose a destination, property, room category, view, and room quantity. Bed choice does not change the price.</p>
       </section>
 
-      <section class="travel-style">
-        <div class="travel-style-image" role="img" aria-label="Friends enjoying an elegant evening in Thailand"></div>
-        <div class="travel-style-copy">
-          <div class="eyebrow light" data-i18n="style.eyebrow">TRAVEL THAT FEELS LIKE YOU</div>
-          <h2 data-i18n="style.title">Different ages.<br />Different energies.<br /><em>Your kind of wonderful.</em></h2>
-          <div class="style-options">
-            <button type="button" data-style="Slow &amp; serene"><span>01</span><div><strong data-i18n="style.slow.title">Slow &amp; serene</strong><small data-i18n="style.slow.copy">Temples, gardens, rivers, gentle days</small></div><b>→</b></button>
-            <button class="active" type="button" data-style="Social &amp; vibrant"><span>02</span><div><strong data-i18n="style.social.title">Social &amp; vibrant</strong><small data-i18n="style.social.copy">Cozy cafés, beaches, nightlife, city energy</small></div><b>→</b></button>
-            <button type="button" data-style="Family explorer"><span>03</span><div><strong data-i18n="style.family.title">Family explorer</strong><small data-i18n="style.family.copy">Easy logistics, shared discovery, flexible pace</small></div><b>→</b></button>
-            <button type="button" data-style="Island reset"><span>04</span><div><strong data-i18n="style.island.title">Island reset</strong><small data-i18n="style.island.copy">Turquoise water, soft sand, nothing rushed</small></div><b>→</b></button>
-          </div>
-        </div>
-      </section>
+      <div class="trip-tools">
+        <div class="shell">
+          <section class="trip-tool" id="travel-style" aria-labelledby="travel-style-title">
+            <header class="trip-tool-heading">
+              <h2 id="travel-style-title" data-i18n="style.title">Find your travel style</h2>
+              <p data-i18n="style.intro">Choose a style to preview a day on your trip.</p>
+            </header>
+            <div class="trip-tool-card">
+              <fieldset class="trip-choices style-choices">
+                <legend class="sr-only" data-i18n="finder.style">Travel style</legend>
+                <label><input class="sr-only" type="radio" name="style-preview" value="Slow &amp; serene" data-preview="slow" /><span data-i18n="style.slow.title">Slow &amp; serene</span></label>
+                <label><input class="sr-only" type="radio" name="style-preview" value="Social &amp; vibrant" data-preview="social" checked /><span data-i18n="style.social.title">Social &amp; vibrant</span></label>
+                <label><input class="sr-only" type="radio" name="style-preview" value="Family explorer" data-preview="family" /><span data-i18n="style.family.title">Family explorer</span></label>
+                <label><input class="sr-only" type="radio" name="style-preview" value="Island reset" data-preview="island" /><span data-i18n="style.island.title">Island reset</span></label>
+              </fieldset>
+              <div class="style-preview" aria-live="polite">
+                <h3 data-i18n="style.sample">A sample day</h3>
+                <p id="style-preview-description">Cozy cafés, night markets and time to explore.</p>
+                <dl class="style-timeline">
+                  <div><dt data-i18n="style.morning">Morning</dt><dd id="style-preview-morning">A neighborhood café</dd></div>
+                  <div><dt data-i18n="style.afternoon">Afternoon</dt><dd id="style-preview-afternoon">Shops and street art</dd></div>
+                  <div><dt data-i18n="style.evening">Evening</dt><dd id="style-preview-evening">Night market or rooftop drinks</dd></div>
+                </dl>
+              </div>
+              <div class="trip-tool-actions"><button class="button" id="use-travel-style" type="button" data-i18n="style.cta">Plan with this style</button></div>
+            </div>
+          </section>
 
-      <section class="rentals shell" id="rentals">
-        <div class="rental-panel">
-          <div class="rental-copy">
-            <div class="eyebrow light" data-i18n="rental.eyebrow">TAKE YOUR OWN ROAD</div>
-            <h2 data-i18n="rental.title">Prefer the wheel?</h2>
-            <p data-i18n="rental.copy">Choose the vehicle type, brand, model, and year that suits you. Self-drive cars start from ฿800 per day; a private car with driver starts from ฿1,700 per day.</p>
-            <ul>
-              <li data-i18n="rental.one">Motorcycles priced by brand and model</li>
-              <li data-i18n="rental.two">Hotel or airport handover options</li>
-              <li data-i18n="rental.three">Sedan, 7-seater, van, premium, or pickup</li>
-            </ul>
-            <button class="button button-light open-planner" type="button" data-transport="Self-drive rental" data-i18n="rental.cta">Explore self-drive</button>
-          </div>
-          <div class="rental-visual">
-            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Scenic road through a tropical landscape" />
-            <div class="rental-badge"><span>CAR &amp; MOTO</span><strong>Freedom,<br />included.</strong></div>
-          </div>
+          <section class="trip-tool" id="rentals" aria-labelledby="transport-title">
+            <header class="trip-tool-heading">
+              <h2 id="transport-title" data-i18n="rental.title">Compare local transport</h2>
+              <p data-i18n="rental.copy">Choose your destination and compare estimated daily rates by vehicle.</p>
+            </header>
+            <div class="trip-tool-card transport-tool-card">
+              <label class="field transport-destination"><span data-i18n="rental.destination">Destination</span><select id="ride-destination"></select></label>
+              <fieldset class="trip-choices ride-choices" aria-describedby="ride-restriction">
+                <legend class="sr-only" data-i18n="rental.mode">Transport option</legend>
+                <label><input class="sr-only" type="radio" name="ride-mode" value="moto" /><span><strong data-i18n="rental.moto">Motorcycle</strong><small data-ride-rate="moto"></small></span></label>
+                <label><input class="sr-only" type="radio" name="ride-mode" value="car" checked /><span><strong data-i18n="rental.car">Self-drive car</strong><small data-ride-rate="car"></small></span></label>
+                <label><input class="sr-only" type="radio" name="ride-mode" value="driver" /><span><strong data-i18n="rental.driver">Car with driver</strong><small data-ride-rate="driver"></small></span></label>
+              </fieldset>
+              <p class="ride-restriction" id="ride-restriction" data-i18n="rental.island" role="status" hidden>On Koh Larn, only motorcycle rental is available.</p>
+              <div class="ride-estimate">
+                <label class="field"><span data-i18n="rental.vehicle">Vehicle model</span><select id="ride-model"></select></label>
+                <div class="ride-price" aria-live="polite" aria-atomic="true">
+                  <span data-i18n="rental.estimate">Estimated rate</span>
+                  <div><strong id="ride-price"></strong> <span data-i18n="rental.unit">/ vehicle / day</span></div>
+                  <span id="ride-capacity"></span>
+                </div>
+              </div>
+              <div class="trip-tool-actions"><button class="button" id="use-transport" type="button" data-i18n="rental.cta">Use in trip planner</button></div>
+            </div>
+          </section>
         </div>
-      </section>
+      </div>
 
       <section class="promise shell" id="cancellation">
         <div class="promise-mark">TM</div>
@@ -367,7 +389,7 @@
           <div class="brand brand-inverse"><img src="assets/twar-mal-logo.jpeg" alt="" /><span class="brand-copy"><strong>Twar Mal</strong><small>TRAVEL &amp; TOUR</small></span></div>
           <p>Private journeys across Thailand, shaped around you.</p>
         </div>
-        <div><h3>Explore</h3><a href="#destinations">Destinations</a><a href="#journeys">Journeys</a><a href="#rentals">Self-drive</a></div>
+        <div><h3>Explore</h3><a href="#destinations">Destinations</a><a href="#journeys">Journeys</a><a href="#rentals" data-i18n="nav.rentals">Transport</a></div>
         <div><h3>Support</h3><a href="#about">How it works</a><a href="#cancellation">Cancellation promise</a><a href="#reviews" data-i18n="reviews.nav">Reviews</a><a href="#policies">Terms &amp; privacy</a><button class="account-trigger footer-button" type="button">Account</button></div>
         <div class="footer-action"><h3>Ready when you are.</h3><button class="button button-outline open-planner" type="button">Plan my trip</button></div>
       </div>
